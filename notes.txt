@@ -1,0 +1,5 @@
+Git Project Notes
+
+- Initialized Git repository
+- Added main.java and notes.txt
+- Practicing branching and merging
